@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://b64.apisrv.space
+
+# Sitemaps
+Sitemap: https://b64.apisrv.space/sitemap.xml

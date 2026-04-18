@@ -1,0 +1,24 @@
+{
+  "pageHeader": {
+    "title": "Base64 圖片檢視器",
+    "description": "一個簡單的工具，用於檢視和解碼 Base64 編碼的圖片。"
+  },
+  "imageViewer": {
+    "inputLabel": "Base64 圖片字串",
+    "inputPlaceholder": "貼上您的 Base64 圖片字串或資料 URI...",
+    "pasteFromClipboard": "從剪貼簿貼上",
+    "clear": "清除",
+    "copiedImage": "圖片已複製到剪貼簿",
+    "copiedBase64": "Base64 值已複製到剪貼簿",
+    "copiedDataUri": "資料 URI 已複製到剪貼簿"
+  },
+  "pageFooter": {
+    "link": "了解 Base64 編碼"
+  },
+  "errors": {
+    "title": "錯誤",
+    "invalidBase64": "無效的 Base64 圖片格式，請檢查您的輸入。",
+    "copyFailed": "複製到剪貼簿失敗，請重試。",
+    "ok": "確定"
+  }
+}

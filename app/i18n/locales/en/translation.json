@@ -1,0 +1,24 @@
+{
+  "pageHeader": {
+    "title": "Base64 Image Viewer",
+    "description": "A simple tool to view and decode base64 encoded images."
+  },
+  "imageViewer": {
+    "inputLabel": "Base64 Image String",
+    "inputPlaceholder": "Paste your base64 image string or data URI here...",
+    "pasteFromClipboard": "Paste from Clipboard",
+    "clear": "Clear",
+    "copiedImage": "Image copied to clipboard",
+    "copiedBase64": "Base64 value copied to clipboard",
+    "copiedDataUri": "Data URI copied to clipboard"
+  },
+  "pageFooter": {
+    "link": "Learn about Base64 encoding"
+  },
+  "errors": {
+    "title": "Error",
+    "invalidBase64": "Invalid base64 image format. Please check your input.",
+    "copyFailed": "Failed to copy to clipboard. Please try again.",
+    "ok": "OK"
+  }
+}
